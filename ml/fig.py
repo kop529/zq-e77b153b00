@@ -1,0 +1,11 @@
+import pandas as pd,numpy as np,matplotlib,re,base64; matplotlib.use('Agg')
+import matplotlib.pyplot as plt; from matplotlib import font_manager as fm; import matplotlib.dates as md
+s=open('tmp/draft_ml/OEC-Raft-Buoy-Sarabun-20Dec.html',encoding='utf-8').read()
+m=re.search(r'font-weight:400;font-display:block;src:url\("?data:[^,]+,([^")]+)',s); open('ml/clean/sarabun.ttf','wb').write(base64.b64decode(m[1])); fm.fontManager.addfont('ml/clean/sarabun.ttf'); plt.rcParams.update({'font.family':fm.FontProperties(fname='ml/clean/sarabun.ttf').get_name(),'font.size':17,'axes.spines.top':False,'axes.spines.right':False})
+d=pd.read_csv('ml/clean/test2568_pred.csv',index_col=0,parse_dates=True); d.index=d.index+pd.Timedelta(hours=6)
+a=d['2025-04-14':'2025-04-19 23:00'].asfreq('1h'); print(len(a),a.isna().sum().to_dict())
+f,ax=plt.subplots(figsize=(9.6,3.5),dpi=200)
+ax.plot(a.actual,color='#0b2f36',lw=2.2); ax.plot(a.ml,color='#c4471f',lw=1.8,ls='--'); ax.axhline(3,color='#888',lw=.8)
+ax.xaxis.set_major_locator(md.DayLocator()); ax.xaxis.set_major_formatter(plt.FuncFormatter(lambda x,p:f'{md.num2date(x).day} เม.ย.')); ax.set_ylabel('ออกซิเจน (mg/L)'); ax.set_xlim(a.index[0],a.index[-1]+pd.Timedelta(hours=1))
+ax.legend(['ค่าที่วัดได้จริง','ค่าที่ ML ทายไว้ก่อน 6 ชั่วโมง','เกณฑ์ 3 mg/L'],frameon=False,ncol=3,loc='lower center',bbox_to_anchor=(.5,1)); f.tight_layout(); f.savefig('ml/fig_test2568.png')
+e=(a.ml-a.actual).abs().mean(); print('MAE ช่วงในรูป',round(e,3))

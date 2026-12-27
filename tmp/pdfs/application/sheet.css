@@ -1,0 +1,38 @@
+* {margin:0;padding:0;box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+:root{--ink:#082f39;--teal:#006961;--orange:#bd451a;--muted:#426469}
+body{font:22px/1.18 THS;color:var(--ink)}
+.sheet{width:210mm;height:296.92mm;position:relative;break-inside:avoid;break-after:page;padding:44px 61px 0}
+.sheet:last-of-type{break-after:auto}
+header,footer,.topic{display:flex;justify-content:space-between;align-items:center}
+header{font-size:21px;line-height:1.05;color:var(--teal);padding-left:24px}
+header b{letter-spacing:1.4px}
+i{font-style:normal;color:var(--muted)}
+h1,h2{line-height:1.05}
+strong,footer b,aside b{color:var(--teal)}
+footer{position:absolute;left:61px;right:61px;bottom:34px;line-height:1.16;color:var(--muted);font-size:17.6px}
+footer b{font-size:19px;white-space:nowrap}
+a{color:var(--teal);text-underline-offset:3px;text-decoration-thickness:.75px}
+.wide{width:297mm;height:209.92mm;padding:54px 70px 0}
+.wide header{font-size:24px;justify-content:flex-start;gap:24px;padding-left:29px}
+.wide header i{border-left:1px solid #8eb2b1;padding-left:23px}
+.wide h1{font-size:65px;margin-top:18px}
+.location{font-size:29px;line-height:1.15;color:var(--muted);margin-top:10px}
+.pic{width:303px;height:202px;position:absolute;right:70px;top:42px}
+table{margin-top:48px;table-layout:fixed;width:100%;border-collapse:collapse;text-align:left;font-size:31px;line-height:1.14}
+th,td{vertical-align:middle}
+th{height:61px;color:var(--teal);font-size:30px}
+td{height:83px}
+th:last-child,td:last-child{padding-left:21px}
+td:last-child{color:var(--teal);font-weight:700}
+.tick{display:inline-block;width:32px;height:20px;vertical-align:baseline}
+.wide footer{left:70px;right:70px;bottom:42px;font-size:23px}
+.project{margin-top:20px}
+.project h1{font-size:50px;margin-bottom:9px}
+.project p{font-size:23px;line-height:1.18}
+.sub{margin-top:14px;color:var(--muted);font-size:21px}
+.topic{margin-top:23px;padding:14px 0}
+h2{display:flex;align-items:baseline;font-size:41px}
+h2 small{color:var(--orange);font-size:32px;margin-right:17px;letter-spacing:1px}
+aside{text-align:right;font-size:18px;line-height:1.08;color:var(--muted)}
+article{display:grid;grid-template-columns:100%;margin-top:22px;font-size:25.7px;line-height:1.25;row-gap:12px;color:#112f35}
+article p{text-indent:1.35em;word-break:normal;overflow-wrap:normal;text-wrap:pretty}

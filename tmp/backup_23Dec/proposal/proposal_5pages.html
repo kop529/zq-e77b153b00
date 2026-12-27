@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<title>ทุ่นเฝ้าระวังระดับแพ — ไฟล์นำเสนอไอเดีย 5 หน้า</title>
+<style>
+  @font-face { font-family: "Sarabun Doc"; src: local("TH Sarabun New"), url("file:///C:/Windows/Fonts/THSarabunNew.ttf"); font-weight: normal; }
+  @font-face { font-family: "Sarabun Doc"; src: local("TH Sarabun New Bold"), url("file:///C:/Windows/Fonts/THSarabunNew%20Bold.ttf"); font-weight: bold; }
+  @font-face { font-family: "Sarabun Doc"; src: local("TH Sarabun New Italic"), url("file:///C:/Windows/Fonts/THSarabunNew%20Italic.ttf"); font-style: italic; }
+  @page { size: A4 landscape; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body { font-family: "Sarabun Doc", "TH Sarabun New", serif; font-size: 17pt; line-height: 1.22; color: #000; }
+  .slide { width: 297mm; height: 210mm; padding: 11mm 15mm 0; position: relative; overflow: hidden; break-after: page; }
+  .slide:last-child { break-after: auto; }
+  .foot { position: absolute; left: 15mm; right: 15mm; bottom: 7mm; display: flex; justify-content: space-between; font-size: 12.5pt; border-top: 0.5pt solid #000; padding-top: 1.5mm; }
+  h2 { font-size: 27pt; line-height: 1.1; margin: 0 0 1mm; }
+  h2 .no { font-weight: normal; margin-right: 3mm; }
+  .rule { border-top: 1.2pt solid #000; margin: 0 0 3mm; }
+  h3 { font-size: 18.5pt; margin: 2.5mm 0 0.5mm; }
+  p { margin: 0 0 1.5mm; }
+  ul, ol { margin: 0 0 1.5mm; padding-left: 6.5mm; }
+  li { margin-bottom: 0.6mm; }
+  .cols { display: flex; gap: 9mm; }
+  .cols > div { min-width: 0; }
+  .sm { font-size: 15pt; line-height: 1.18; }
+  .xs { font-size: 12.5pt; line-height: 1.15; }
+  .ref { font-size: 12.5pt; vertical-align: baseline; }
+  table { width: 100%; border-collapse: collapse; border-top: 1.2pt solid #000; border-bottom: 1.2pt solid #000; line-height: 1.13; margin: 1mm 0 1.5mm; }
+  th, td { text-align: left; vertical-align: top; padding: 1.1mm 3mm 1.1mm 0; font-size: 15pt; }
+  th { border-bottom: 0.6pt solid #000; }
+  tr + tr td { border-top: 0.3pt solid #aaa; }
+  td.r, th.r { text-align: right; padding-right: 0; white-space: nowrap; }
+  .tight td { padding-top: 0.6mm; padding-bottom: 0.6mm; }
+  .ph { border-bottom: 1pt dotted #000; padding: 0 1.5mm; background: #fff6cc; }
+
+  /* cover */
+  .kicker { font-size: 17pt; margin-top: 4mm; }
+  .title { font-size: 50pt; font-weight: bold; line-height: 1.05; margin: 7mm 0 2mm; }
+  .subtitle { font-size: 22pt; line-height: 1.2; max-width: 215mm; margin-bottom: 7mm; }
+  .meta { border: none; width: auto; margin: 0 0 8mm; }
+  .meta td { border: none !important; font-size: 17pt; padding: 0.4mm 8mm 0.4mm 0; }
+  .meta td:first-child { font-weight: bold; white-space: nowrap; }
+  .three { display: flex; border-top: 1.2pt solid #000; padding-top: 3mm; }
+  .three > div { flex: 1; padding: 0 6mm; border-left: 0.5pt solid #000; }
+  .three > div:first-child { padding-left: 0; border-left: none; }
+  .three .lab { font-weight: bold; font-size: 18.5pt; margin-bottom: 1mm; }
+
+  /* numbers */
+  .num { font-size: 34pt; font-weight: bold; line-height: 1; margin-top: 2mm; }
+  .numlab { font-size: 15pt; line-height: 1.15; margin-bottom: 2.5mm; }
+
+  /* LINE message mock */
+  .msg { border: 0.8pt solid #000; padding: 2.5mm 3.5mm; font-size: 15pt; line-height: 1.2; }
+  .msg-head { font-size: 13pt; border-bottom: 0.5pt solid #000; margin-bottom: 1.2mm; padding-bottom: 0.8mm; }
+  .msg-foot { font-size: 13pt; font-style: italic; margin-top: 1.2mm; }
+  .msg-btns { display: flex; gap: 3mm; margin-top: 2mm; }
+  .msg-btns span { flex: 1; text-align: center; border: 0.6pt solid #000; padding: 0.3mm 0; font-size: 13.5pt; }
+  .cap { font-size: 13.5pt; font-weight: bold; margin-top: 1mm; }
+  .refs { columns: 2; column-gap: 9mm; padding-left: 5mm; margin: 0; }
+  .refs li { font-size: 12pt; line-height: 1.12; margin-bottom: 0.6mm; overflow-wrap: anywhere; break-inside: avoid; }
+</style>
+</head>
+<body>
+
+<!-- ============ หน้า 1 ============ -->
+<section class="slide">
+  <div class="kicker">ไฟล์นำเสนอไอเดียนวัตกรรม · OEC Hackathon Season 3: Local Ignite จุดประกายความคิด ปลุกชีวิตชุมชน</div>
+  <div class="title">ทุ่นเฝ้าระวังระดับแพ</div>
+  <div class="subtitle">ทุ่นวัดน้ำใต้แพเลี้ยงหอย ที่ส่ง LINE บอกผู้เลี้ยงว่าน้ำชั้นไหนกำลังแย่ และควรเตรียมทำอะไร ก่อนหอยตาย</div>
+  <table class="meta">
+    <tr><td>ทีม</td><td><span class="ph">[ชื่อทีม]</span></td></tr>
+    <tr><td>สถานศึกษา</td><td><span class="ph">[ชื่อโรงเรียน อำเภอ]</span> จ.ชลบุรี</td></tr>
+    <tr><td>ชุมชนเป้าหมาย</td><td>ผู้เลี้ยงหอยแมลงภู่และหอยนางรมแบบแขวน ต.อ่างศิลา และ ต.คลองตำหรุ อ.เมืองชลบุรี</td></tr>
+    <tr><td>ประเด็นความยั่งยืน</td><td>เศรษฐกิจที่ยั่งยืน (Economy)</td></tr>
+    <tr><td>เป้าหมายที่สอดคล้อง</td><td>SDG 14 ทรัพยากรทางทะเล</td></tr>
+  </table>
+  <div class="three">
+    <div><div class="lab">ปัญหา</div>ผู้เลี้ยงหอยในอ่าวชลบุรีมักรู้ว่าน้ำขาดออกซิเจนหรือจืดเกินไปตอนหอยตายแล้ว และหอยที่ตายเพราะน้ำขาดออกซิเจนแทบขอเงินเยียวยาไม่ได้</div>
+    <div><div class="lab">ไอเดีย</div>ทุ่นราคาไม่แพงผูกกับแพ วัดออกซิเจนที่ความลึก 1 ม. และ 3 ม. พร้อมความเค็มทุก 15 นาที แล้วเตือนผ่าน LINE แยกตามรูปแบบฟาร์ม</div>
+    <div><div class="lab">ก้าวแรก</div>คุยกับผู้เลี้ยง 10 รายและประมงอำเภอ ตั้งเกณฑ์เตือนร่วมกัน แล้วทดสอบทุ่นต้นแบบ 1–2 ลูกที่แพจริง</div>
+  </div>
+  <div class="foot"><span>ทุ่นเฝ้าระวังระดับแพ</span><span>1 / 5</span></div>
+</section>
+
+<!-- ============ หน้า 2 ============ -->
+<section class="slide">
+  <h2><span class="no">1</span>ชุมชนและปัญหา</h2>
+  <div class="rule"></div>
+  <div class="cols">
+    <div style="flex:1.25">
+      <h3 style="margin-top:0">ชุมชน</h3>
+      <p>ทะเลหน้า ต.อ่างศิลา และ ต.คลองตำหรุ มีแพเลี้ยงหอยแมลงภู่และหอยนางรมห่างฝั่ง 0.5–3 กม. <span class="ph">[ทีมเกี่ยวข้องกับชุมชนนี้อย่างไร เช่น บ้านสมาชิก หรือระยะจากโรงเรียน]</span></p>
+      <h3>เกิดอะไรขึ้นแล้ว</h3>
+      <ul>
+        <li>ต.ค. 2565 กรมประมงตรวจแปลงหอยคลองตำหรุช่วงหอยตายจำนวนมาก พบความเค็มในแปลงเดียวกันต่างกัน 14 กับ 26 ppt และออกซิเจน 3.22 mg/L <span class="ref">[1]</span></li>
+        <li>ก.ย. 2566 แปลงหอยแมลงภู่กว่า 80% จากเกือบ 300 แปลงในชลบุรีได้รับผลกระทบจากแพลงก์ตอนบลูม <span class="ref">[2]</span></li>
+        <li>งานวิจัยแถวศรีราชาปี 2569 พบว่าน้ำขาดออกซิเจนเกิดคู่กับน้ำแบ่งชั้นและน้ำจืดไหลลงมาก และเสนอให้ตรวจวัดอัตโนมัติต่อเนื่อง <span class="ref">[3]</span></li>
+      </ul>
+      <h3>ทำไมผู้เลี้ยงรู้ตัวช้า</h3>
+      <ul>
+        <li><b>น้ำแบ่งชั้น</b> น้ำจืดลอยอยู่บน ชั้นล่างอาจขาดออกซิเจน มองจากเรือไม่เห็น</li>
+        <li><b>หอยปิดฝาทนได้ช่วงหนึ่ง</b> แล้วตายพร้อมกันหลายเชือก ในการทดลอง เมื่อความเค็มลดฉับพลันเหลือ 10–15 ppt หอยแมลงภู่เขียวกรองน้ำลดลงชัด และรอดน้อยเมื่อต่ำกว่า 10 ppt <span class="ref">[13]</span></li>
+        <li><b>ออกซิเจนต่ำสุดตอนเช้ามืด</b> แพลงก์ตอนสร้างออกซิเจนตอนกลางวัน แต่ใช้ออกซิเจนตอนกลางคืน ถ้าน้ำเปลี่ยนสีเพราะแพลงก์ตอนเยอะ กลางคืนออกซิเจนจะตกแรง ตอนนั้นผู้เลี้ยงไม่ได้อยู่ที่แพ</li>
+        <li><b>เครื่องมือที่มีวัดระดับอ่าว</b> ดาวเทียมเห็นแค่ผิวน้ำ สถานี ม.บูรพา มีจุดเดียวนอกบางแสน <span class="ref">[7][8]</span></li>
+      </ul>
+    </div>
+    <div style="flex:1">
+      <h3 style="margin-top:0">เงินเยียวยาไม่พอ</h3>
+      <div class="num">≈ 540,000 บาท</div>
+      <div class="numlab">มูลค่าหอยแมลงภู่ 1 ไร่ ถ้าผลผลิต 30 ตัน/ไร่ ราคา 18 บาท/กก. (สมมติฐาน จะยืนยันกับผู้เลี้ยง)</div>
+      <div class="num">12,350 บาท</div>
+      <div class="numlab">เงินเยียวยาสูงสุดต่อไร่ ไม่เกิน 5 ไร่ ต้องขึ้นทะเบียนก่อนเกิดภัย <span class="ref">[4]</span> คิดเป็นราว 2% ของมูลค่าหอย</div>
+      <div class="num">0 บาท</div>
+      <div class="numlab">กรณีหอยตายเพราะน้ำเสียหรือออกซิเจนน้อย ซึ่งหน่วยงานวินิจฉัยว่าไม่เข้าเกณฑ์ภัยพิบัติ <span class="ref">[5][6]</span></div>
+      <h3>กลุ่มเป้าหมาย</h3>
+      <p class="sm">ผู้เลี้ยงหอยแบบแขวนเชือกหรือแขวนพวง ส่วนแพปักหลักไม้ไผ่ได้รับคำเตือนเหมือนกันแต่วิธีรับมือต่างกัน ผู้เลี้ยงหอยแครงบนพื้นเลนยังไม่อยู่ในระยะแรก ทีมยังไม่ได้ลงพื้นที่สัมภาษณ์ ข้อมูลหน้านี้มาจากรายงานและข่าว <span class="ph">[ถ้าคุยกับผู้เลี้ยงแล้ว ใส่สิ่งที่ได้ยินจริง 1–2 ประโยค]</span></p>
+    </div>
+  </div>
+  <div class="foot"><span>ทุ่นเฝ้าระวังระดับแพ</span><span>2 / 5</span></div>
+</section>
+
+<!-- ============ หน้า 3 ============ -->
+<section class="slide">
+  <h2><span class="no">2</span>แนวคิดนวัตกรรม</h2>
+  <div class="rule"></div>
+  <p><b>วัด</b> ทุ่นผูกกับแพวัดออกซิเจนละลายน้ำ (DO) ที่ 1 ม. และ 3 ม. ความเค็ม และอุณหภูมิ ทุก 15 นาที ใช้ไฟโซลาร์เซลล์ ส่งข้อมูลผ่านซิม 4G
+  · <b>เตือน</b> เมื่อค่าน้ำเปลี่ยนระดับ ระบบส่ง LINE ถึงผู้เลี้ยงในกลุ่ม และกดดูค่าน้ำเองได้ตลอดเวลา
+  · <b>ทำ</b> ข้อความบอกว่าชั้นไหนมีปัญหาและควรเตรียมทำอะไร แยกตามรูปแบบฟาร์ม ทุ่น 1 ลูกใช้ร่วมกันหลายแพที่อยู่ใกล้กัน</p>
+  <div class="cols" style="gap:10mm;align-items:flex-start">
+    <div style="flex:1.55">
+<svg viewBox="0 0 640 300" width="100%" style="display:block" font-family="Sarabun Doc, TH Sarabun New" font-size="17" fill="#000" stroke="#000">
+  <path d="M20 80 Q 40 74 60 80 T 100 80 T 140 80 T 180 80 T 220 80 T 260 80 T 300 80 T 340 80 T 380 80 T 420 80 T 460 80 T 500 80" fill="none" stroke-width="1.2"/>
+  <rect x="60" y="66" width="200" height="10" fill="#fff" stroke-width="1.2"/>
+  <text x="160" y="56" text-anchor="middle" stroke="none">แพเชือก</text>
+  <g stroke-width="1"><line x1="90" y1="76" x2="90" y2="215"/><line x1="130" y1="76" x2="130" y2="215"/><line x1="170" y1="76" x2="170" y2="215"/><line x1="210" y1="76" x2="210" y2="215"/><line x1="250" y1="76" x2="250" y2="215"/></g>
+  <g fill="none" stroke-width="0.8"><ellipse cx="90" cy="190" rx="6" ry="22"/><ellipse cx="130" cy="190" rx="6" ry="22"/><ellipse cx="170" cy="190" rx="6" ry="22"/><ellipse cx="210" cy="190" rx="6" ry="22"/><ellipse cx="250" cy="190" rx="6" ry="22"/></g>
+  <text x="160" y="235" text-anchor="middle" stroke="none" font-size="15">เชือกแขวนหอย</text>
+  <rect x="330" y="62" width="44" height="22" rx="3" fill="#fff" stroke-width="1.2"/>
+  <line x1="352" y1="62" x2="352" y2="36" stroke-width="1"/><rect x="336" y="28" width="32" height="8" fill="#fff" stroke-width="1"/>
+  <text x="352" y="20" text-anchor="middle" stroke="none" font-size="15">แผงโซลาร์ + เสาสัญญาณ</text>
+  <line x1="260" y1="71" x2="330" y2="71" stroke-dasharray="4 3" stroke-width="1"/>
+  <line x1="352" y1="84" x2="352" y2="240" stroke-width="1.2"/>
+  <rect x="345" y="122" width="14" height="14" fill="#fff" stroke-width="1.2"/>
+  <rect x="345" y="196" width="14" height="14" fill="#fff" stroke-width="1.2"/>
+  <path d="M346 240 L358 240 L352 250 Z" fill="#000"/>
+  <text x="372" y="134" stroke="none">หัววัด 1 ม.: DO ความเค็ม อุณหภูมิ</text>
+  <text x="372" y="208" stroke="none">หัววัด 3 ม.: DO</text>
+  <text x="372" y="248" stroke="none" font-size="15">ตุ้มถ่วง</text>
+  <line x1="20" y1="150" x2="620" y2="150" stroke-dasharray="2 4" stroke-width="0.8"/>
+  <text x="615" y="112" text-anchor="end" stroke="none" font-size="15">ชั้นบน: น้ำจืดที่ไหลลงมาลอยอยู่</text>
+  <text x="615" y="172" text-anchor="end" stroke="none" font-size="15">ชั้นล่าง: ออกซิเจนอาจต่ำ</text>
+  <path d="M20 270 Q 120 262 220 270 T 420 268 T 620 270" fill="none" stroke-width="1.2"/>
+  <text x="615" y="292" text-anchor="end" stroke="none" font-size="15">พื้นโคลน</text>
+  <line x1="300" y1="250" x2="300" y2="268" stroke-width="0.8"/><path d="M297 253 L300 248 L303 253" fill="none" stroke-width="0.8"/><path d="M297 264 L300 269 L303 264" fill="none" stroke-width="0.8"/>
+  <text x="294" y="263" text-anchor="end" stroke="none" font-size="14">ห่างโคลนอย่างน้อย 0.5 ม.</text>
+</svg>
+      <div class="cap">ภาพที่ 1 ทุ่นผูกกับแพ หัววัด 2 ความลึกแยกปัญหาชั้นบนกับชั้นล่าง</div>
+    </div>
+    <div style="flex:1">
+      <div class="msg">
+        <div class="msg-head">ทุ่นแพ 2 · คลองตำหรุ · 14:30 น.</div>
+        <div><b>เตือน: ชั้นล่างขาดออกซิเจน</b></div>
+        <div>ความลึก 3 ม. ออกซิเจนเหลือ 2.4 (ควรเกิน 4)</div>
+        <div>ความลึก 1 ม. ยังปกติ ออกซิเจน 5.1 ความเค็ม 27</div>
+        <div>แพเชือก: ยกเชือกขึ้นไว้ที่ 1–1.5 ม.</div>
+        <div>แพปักหลัก: เตรียมเก็บหอยที่ได้ขนาด</div>
+        <div class="msg-foot">ระบบช่วยตัดสินใจ ผู้เลี้ยงควรตรวจหอยและตัดสินใจเอง</div>
+        <div class="msg-btns"><span>รับทราบ</span><span>ขอความช่วยเหลือ</span></div>
+      </div>
+      <div class="cap">ภาพที่ 2 ตัวอย่างข้อความ LINE (ร่างแรก ให้ผู้เลี้ยงช่วยปรับคำ)</div>
+      <p class="xs" style="margin-top:1.5mm"><b>ชาวบ้านแจ้งสีและกลิ่นน้ำได้</b> กดปุ่มพร้อมรูป แจ้ง 1 คน = บอกทั้งกลุ่ม แจ้งตรงกัน 2 แพ หรือ DO ลดด้วย = เตือน "คืนนี้ระวังออกซิเจนตก"</p>
+    </div>
+  </div>
+  <table>
+    <thead><tr><th style="width:15%">ระดับ</th><th style="width:37%">เงื่อนไข (เกณฑ์ตั้งต้น จะปรับกับผู้เลี้ยง)</th><th style="width:27%">แพเชือก / พวงแขวน</th><th>ปักหลักไม้ไผ่</th></tr></thead>
+    <tr><td>เฝ้าระวัง</td><td>DO ชั้นใดชั้นหนึ่ง 3–4 mg/L หรือความเค็มที่ 1 ม. 20–24 ppt</td><td>เตรียมเรือ คน และติดต่อผู้รับซื้อ</td><td>เหมือนกัน</td></tr>
+    <tr><td>ชั้นบนจืด</td><td>ความเค็มที่ 1 ม. ต่ำกว่า 20 ppt แต่ DO ที่ 3 ม. ยังดี</td><td>หย่อนเชือกลง ให้สูงจากโคลน 0.5 ม.</td><td>เก็บหอยที่ได้ขนาดก่อน</td></tr>
+    <tr><td>ชั้นล่างขาด O₂</td><td>DO ที่ 3 ม. ต่ำกว่า 3 mg/L ติดกัน 2 รอบ แต่ชั้นบนยังดี</td><td>ยกเชือกขึ้นไว้ที่ 1–1.5 ม.</td><td>เก็บหอยที่ได้ขนาดก่อน</td></tr>
+    <tr><td>วิกฤต</td><td>DO ต่ำกว่า 2.5 mg/L ทั้ง 2 ชั้น หรือเค็มต่ำกว่า 15 ppt นานเกิน 12 ชม.</td><td colspan="2">เก็บหอยที่ขายได้ กดส่งข้อมูลให้ประมงอำเภอ และเก็บเนื้อหอยส่งตรวจโลหะหนักที่แล็บ</td></tr>
+  </table>
+  <p class="sm">ค่า DO 4 mg/L อิงเกณฑ์คุณภาพน้ำทะเลของหน่วยงาน <span class="ref">[9][11]</span> เตือนช่วง 20:00–05:00 ข้อความจะบอกให้เตรียมของแล้วออกเรือตอนฟ้าสาง ถ้ามีประกาศคลื่นลมแรง บรรทัดแรกจะเขียนว่า "งดออกเรือ"</p>
+  <div class="foot"><span>ทุ่นเฝ้าระวังระดับแพ</span><span>3 / 5</span></div>
+</section>
+
+<!-- ============ หน้า 4 ============ -->
+<section class="slide">
+  <h2><span class="no">3</span>ความเป็นไปได้</h2>
+  <div class="rule"></div>
+  <div class="cols">
+    <div style="flex:1">
+      <h3 style="margin-top:0">ต่างจากที่มีอยู่อย่างไร</h3>
+      <p class="sm">เครื่องวัดออกซิเจนที่ส่งข้อมูลเข้ามือถือมีใช้ในบ่อกุ้งแล้ว เช่น Aqua-IoT ของ สวทช. ราวบ่อละ 200,000 บาท <span class="ref">[10]</span> สถานี ม.บูรพา และภาพดาวเทียม GISTDA เตือนน้ำเขียวระดับอ่าว <span class="ref">[7][8]</span> สิ่งที่ทีมเพิ่มคือวัด 2 ความลึกใต้แพในทะเลเปิด แล้วบอกว่าควรยกหรือหย่อนเชือก โดยให้ผู้เลี้ยงกับประมงอำเภอช่วยกำหนดเกณฑ์</p>
+      <h3>อุปกรณ์ต้นแบบ ราว 24,000 บาทต่อลูก</h3>
+      <p class="sm">หัววัดออกซิเจน 2 จุด หัววัดความเค็ม บอร์ด ESP32 กับโมดูล 4G แผงโซลาร์ 20 วัตต์ และแบตเตอรี่ลิเทียมฟอสเฟต ซื้อได้ในไทยหรือสั่งออนไลน์ ระบบเตือนใช้ LINE Official Account แพ็กเกจฟรี ส่งได้ 300 ข้อความต่อเดือน <span class="ref">[12]</span> พอสำหรับช่วงทดลอง</p>
+      <h3>ข้อจำกัดที่รู้แล้ว</h3>
+      <ul class="sm">
+        <li>บางครั้ง DO ต่ำสุดอยู่ชั้นกลาง <span class="ref">[3]</span> จะวัดทุก 0.5 ม. เทียบว่า 2 ความลึกพอไหม</li>
+        <li>ทุ่น 1 ลูกใช้แทนแพได้ในรัศมีเท่าไร ต้องวัดเทียบที่แพข้างเคียงก่อน (คาด 300–500 ม.)</li>
+        <li>ข้อมูลทุ่นใช้แทนผลตรวจทางราชการไม่ได้ แต่บอกได้ว่าควรเก็บน้ำเมื่อไร</li>      </ul>
+    </div>
+    <div style="flex:1">
+      <h3 style="margin-top:0">ความเสี่ยงและแผนสำรอง</h3>
+      <table class="tight">
+        <thead><tr><th style="width:38%">ความเสี่ยง</th><th>แผนสำรอง</th></tr></thead>
+        <tr><td>ช่วงทดสอบไม่เกิดเหตุจริง</td><td>จำลองในถังน้ำกร่อย และป้อนข้อมูลเหตุการณ์ปี 2565</td></tr>
+        <tr><td>น้ำลงจนหัววัดแตะโคลน</td><td>เลือกแพลึก 4 ม. ขึ้นไปตอนน้ำลง หรือใส่ทุ่นกันชน</td></tr>
+        <tr><td>สัญญาณ 4G หลุด</td><td>ทุ่นเก็บข้อมูลไว้ แล้วส่งย้อนหลัง</td></tr>
+        <tr><td>เพรียงเกาะหัววัด</td><td>หุ้มตาข่ายทองแดง เช็ดทุก 1–2 สัปดาห์</td></tr>
+        <tr><td>ทุ่นหายหรือถูกเรือชน</td><td>สีสะท้อนแสง ป้ายชื่อกลุ่ม และ GPS</td></tr>
+        <tr><td>เตือนบ่อยจนคนไม่สนใจ</td><td>เตือนเฉพาะระดับเฝ้าระวังขึ้นไป ปรับเกณฑ์ทุกเดือน</td></tr>
+        <tr><td>น้ำเสียพาโลหะหนักเข้าแปลง</td><td>ทุ่นไม่ได้ตรวจเอง เมื่อความเค็มลดฮวบจะแจ้งให้เก็บเนื้อหอยส่งแล็บ ชุดตรวจแถบสีใช้สาธิตได้ แต่ตรวจได้แค่น้ำ <span class="ref">[14]</span></td></tr>
+      </table>
+    </div>
+  </div>
+  <table class="tight">
+    <thead><tr><th style="width:18%">ระยะ</th><th style="width:32%">ทำอะไร</th><th style="width:33%">วัดผล</th><th>ไปต่อเมื่อ</th></tr></thead>
+    <tr><td>0 ฟังผู้เลี้ยง · ม.ค.–ก.พ. 2570</td><td>สัมภาษณ์ผู้เลี้ยง 10 ราย คุยกับประมงอำเภอ ร่างเกณฑ์เตือนร่วมกัน</td><td>กี่รายยกหรือหย่อนเชือกได้ และยอมจ่ายค่าบำรุงเท่าไร</td><td>5 ใน 10 รายอยากลองใช้</td></tr>
+    <tr><td>1 ทดสอบทุ่น · มี.ค.–พ.ค. 2570</td><td>ทดสอบในถัง แล้วติดทุ่น 1–2 ลูกที่แพจริง ผู้เลี้ยง 10 คนรับข้อความ ประชุมผู้เลี้ยงอาวุโสเดือนละครั้ง</td><td>DO ต่างจากเครื่องมาตรฐานไม่เกิน 0.5 mg/L 9 ใน 10 ครั้ง ส่งข้อมูลได้ 95% ผู้เลี้ยง 8 ใน 10 อ่านแล้วรู้ว่าต้องทำอะไร</td><td>ผ่านทั้ง 3 ข้อ</td></tr>
+    <tr><td>2 ฤดูน้ำจืด · ส.ค.–ต.ค. 2570</td><td>ทุ่น 3 ลูก 20 ฟาร์ม เทียบแพข้างเคียงหารัศมี ประชุมทุก 3 เดือน</td><td>เตือนผิดไม่เกิน 1 ใน 3 ครั้ง จำนวนครั้งที่ผู้เลี้ยงทำตาม</td><td>ครึ่งหนึ่งยอมจ่ายค่าบำรุง</td></tr>
+    <tr><td>3 ชุมชนดูแลเอง · ปี 2571</td><td>ทุ่น 5 ลูก 50 ฟาร์ม กลุ่มผู้เลี้ยงเป็นเจ้าของ ฝึกคนในชุมชนดูแลต่อ</td><td>ทุ่นทำงาน 90% ของวัน เก็บค่าบำรุงได้ครบ</td><td>–</td></tr>
+    <tr><td>ต่อยอด · หลังปี 2571</td><td>ทุ่นวัดน้ำชั้นติดพื้นสำหรับหอยแครงบนพื้นเลน และหัววัดโลหะหนักบนทุ่น</td><td>–</td><td>มีรุ่นที่ชุมชนจ่ายไหว</td></tr>
+  </table>
+  <div class="foot"><span>ทุ่นเฝ้าระวังระดับแพ</span><span>4 / 5</span></div>
+</section>
+
+<!-- ============ หน้า 5 ============ -->
+<section class="slide">
+  <h2><span class="no">4</span>ความยั่งยืนและผลกระทบ</h2>
+  <div class="rule"></div>
+  <div class="cols">
+    <div style="flex:0.95">
+      <h3 style="margin-top:0">ค่าใช้จ่ายต่อทุ่นต่อปี (ประมาณการ)</h3>
+      <table class="tight">
+        <tr><td>ค่าเสื่อมทุ่นรุ่นใช้งานจริง (ราว 33,000 บาท ใช้ 3 ปี)</td><td class="r">11,000</td></tr>
+        <tr><td>น้ำมันเรือไปดูแลทุ่น เดือนละ 2 ครั้ง</td><td class="r">3,000</td></tr>
+        <tr><td>ฝาหัววัดออกซิเจน อะไหล่ และแบตเตอรี่สำรอง</td><td class="r">4,500</td></tr>
+        <tr><td>น้ำยาสอบเทียบ ตาข่ายทองแดง และซิม 4G</td><td class="r">2,500</td></tr>
+        <tr><td><b>รวมต่อทุ่น</b></td><td class="r"><b>ราว 21,000</b></td></tr>
+        <tr><td>ตรวจโลหะหนักในเนื้อหอย 2–3 ครั้งต่อรอบเลี้ยง</td><td class="r"><span class="ph">[รอราคา]</span></td></tr>
+      </table>
+      <p class="sm">ระยะที่ 3 ทุ่น 5 ลูกบวกค่า LINE แพ็กเกจ Basic <span class="ref">[12]</span> รวมราว 121,000 บาทต่อปี แบ่งกัน 50 ฟาร์ม <b>ตกฟาร์มละราว 200 บาทต่อเดือน</b> ค่าตรวจแล็บจะรวมเข้าค่าบำรุงเมื่อได้ราคา ถ้าแพงเกินจะขอให้หน่วยงานช่วยตรวจ</p>
+      <p class="sm">งบตั้งต้นจะขอจากเทศบาลตำบล กองทุนหมู่บ้าน และสมาคมประมงจังหวัดก่อน ถ้าได้ทุนเอกชนจะใช้ซื้ออุปกรณ์เท่านั้น ข้อมูลเป็นของกลุ่มผู้เลี้ยงและเปิดให้ทุกคนดู งบทุ่นลูกแรกมาจาก <span class="ph">[กรอกตามจริง]</span></p>
+    </div>
+    <div style="flex:1.05">
+      <h3 style="margin-top:0">ใครมีส่วนร่วม</h3>
+      <table class="tight">
+        <thead><tr><th style="width:40%">ผู้มีส่วนได้เสีย</th><th>บทบาท</th></tr></thead>
+        <tr><td>ผู้เลี้ยงหอย 2 ตำบล</td><td>ร่วมกำหนดเกณฑ์และคำเตือน เลือกจุดผูกทุ่นตามกระแสน้ำ ลม และทางเรือ แจ้งสีและกลิ่นน้ำ</td></tr>
+        <tr><td>กลุ่มผู้เลี้ยง / วิสาหกิจชุมชน</td><td>เป็นเจ้าของทุ่นและบัญชี LINE เก็บค่าบำรุง</td></tr>
+        <tr><td>ผู้รับซื้อหอย</td><td>รับซื้อเมื่อผู้เลี้ยงต้องเร่งเก็บหอย</td></tr>
+        <tr><td>ประมงอำเภอ และ สคพ.13</td><td>ช่วยตั้งเกณฑ์ ลงเก็บตัวอย่างน้ำเมื่อได้รับแจ้ง</td></tr>
+        <tr><td>สถาบันวิทย์ทางทะเล ม.บูรพา</td><td>เครื่องวัดมาตรฐานสำหรับเทียบค่า (กำลังขอความร่วมมือ)</td></tr>
+        <tr><td>สมาคมประมง / เทศบาล</td><td>กระจายข่าว และเป็นแหล่งงบตั้งต้น</td></tr>
+      </table>
+      <h3>ผลกระทบที่จะวัด</h3>
+      <ul class="sm">
+        <li><b>เศรษฐกิจ</b> มูลค่าหอยที่รักษาไว้หรือขายทันในแต่ละเหตุการณ์ เทียบกับค่าบำรุง</li>
+        <li><b>สังคม</b> จำนวนครั้งที่ผู้เลี้ยงทำตามคำเตือน และจำนวนที่ยังจ่ายค่าบำรุงในปีที่ 2</li>
+        <li><b>สิ่งแวดล้อม</b> เจ้าหน้าที่ลงเก็บน้ำได้ภายใน 24 ชม. หลังค่าผิดปกติ และหอยตายที่ต้องทิ้งลงทะเลน้อยลง</li>
+      </ul>
+    </div>
+  </div>
+  <h3 style="font-size:15pt;margin-top:1mm">แหล่งอ้างอิง</h3>
+  <ol class="refs">
+    <li>กรมประมง. รายงานตรวจวัดคุณภาพน้ำ แปลงหอย ต.คลองตำหรุ, 19 ต.ค. 2565. <span class="ph">[ลิงก์ต้นฉบับ]</span></li>
+    <li>สผ. แพลงก์ตอนบลูมก่อให้เกิดเขตมรณะในทะเลภาคตะวันออก, 24 ก.ย. 2566. onep.go.th/?p=84693</li>
+    <li>Kaewkhong et al. Physico-biochemical controls on dissolved oxygen dynamics in the Eastern Upper Gulf of Thailand. Front. Mar. Sci. 12 (2569). doi.org/10.3389/fmars.2025.1708069</li>
+    <li>ห้องสมุดเพื่อเกษตรกรไทย ม.เกษตรศาสตร์. เกณฑ์ใหม่ช่วยเหลือเกษตรกรประสบภัย มีผล 21 ส.ค. 2569. thaifarmer.lib.ku.ac.th/news/6a91477a89f364108cdfaf37</li>
+    <li>ปภ. ข้อหารือ: หอยแมลงภู่ตายจากน้ำเสีย ออกซิเจนน้อย. <span class="ph">[ลิงก์ต้นฉบับ]</span></li>
+    <li>ศูนย์ติดตามภัยพิบัติด้านการเกษตร จ.ชลบุรี. รายงานการประชุมครั้งที่ 2/2566. <span class="ph">[ลิงก์ต้นฉบับ]</span></li>
+    <li>สถาบันวิทยาศาสตร์ทางทะเล ม.บูรพา. ระบบเฝ้าระวังน้ำทะเลเปลี่ยนสี สถานีบางแสน. <span class="ph">[ลิงก์ต้นฉบับ]</span></li>
+    <li>GISTDA. คลอโรฟิลล์-เอ เฉลี่ยรายวัน. ocean.gistda.or.th</li>
+    <li>กรมควบคุมมลพิษ. มาตรฐานคุณภาพน้ำทะเล. pcd.go.th</li>
+    <li>NSTDA. Aqua-IoT: Innovation for Aquaculture 4.0, 2565. nstda.or.th</li>
+    <li>สผ. กรมทะเลและชายฝั่งตรวจสอบน้ำทะเลสีเขียวชลบุรี, 1 มี.ค. 2567. onep.go.th/?p=91130</li>
+    <li>Relevant Audience. LINE OA pricing in Thailand. relevantaudience.com</li>
+    <li>McFarland et al. Effect of acute salinity changes on … Perna viridis. Aquatic Invasions 8(3): 299–310 (2556)</li>
+    <li>Cayman Chemical. Cadmium / Lead Detection Kit (ตรวจในน้ำ). caymanchem.com</li>
+  </ol>
+  <div class="foot"><span>ทุ่นเฝ้าระวังระดับแพ</span><span>5 / 5</span></div>
+</section>
+
+</body>
+</html>

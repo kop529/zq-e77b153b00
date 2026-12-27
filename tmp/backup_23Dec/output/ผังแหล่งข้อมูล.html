@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<title>ผังแหล่งข้อมูล | ทุ่นเฝ้าระวังระดับแพ</title>
+<style>
+@font-face{font-family:"Sarabun Doc";src:local("TH Sarabun New"),url("file:///C:/Windows/Fonts/THSarabunNew.ttf");font-weight:400}
+@font-face{font-family:"Sarabun Doc";src:local("TH Sarabun New Bold"),url("file:///C:/Windows/Fonts/THSarabunNew%20Bold.ttf");font-weight:700}
+@page{size:A4 landscape;margin:0}
+*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+:root{--ink:#082f39;--teal:#006961;--orange:#c84718;--paper:#fbf5e9;--line:#b1c8c5;--muted:#3f6064}
+html,body{margin:0;font-family:"Sarabun Doc","TH Sarabun New",sans-serif;color:var(--ink)}
+.page{width:297mm;height:210mm;padding:11mm 13mm 0;position:relative;overflow:hidden}
+h1{font-size:34pt;line-height:1;margin:0}
+.sub{font-size:16pt;color:var(--muted);margin:1mm 0 5mm}
+.flow{display:flex;align-items:stretch;gap:0}
+.step{flex:1;border-top:4px solid var(--teal);background:#f3f8f7;padding:3mm 3mm 3mm}
+.arrow{width:7mm;display:flex;align-items:center;justify-content:center;color:var(--orange);font-size:26pt;font-weight:700}
+.no{font-size:13pt;font-weight:700;color:var(--teal);letter-spacing:.5px}
+.step h2{font-size:20pt;line-height:1;margin:.5mm 0 1.5mm}
+.q{font-size:13.5pt;color:var(--muted);line-height:1.05;margin-bottom:2mm;min-height:9mm}
+.src{background:#fff;border-left:3px solid var(--teal);padding:1.2mm 2mm;margin-top:1.6mm;font-size:13.5pt;line-height:1.02}
+.src b{display:block;font-size:14pt}
+.src.team{border-left-color:var(--orange)}
+.src.ai{border-left-color:#8a9ea0;color:var(--muted)}
+.out{display:flex;gap:5mm;margin-top:4mm;align-items:stretch}
+.box{flex:1;border:1.5px solid var(--ink);padding:2mm 3mm;font-size:14pt;line-height:1.05}
+.box h3{font-size:16pt;margin:0 0 1mm}
+.legend{display:flex;gap:6mm;font-size:13pt;color:var(--muted);margin-top:3mm}
+.legend span:before{content:"";display:inline-block;width:3mm;height:3.5mm;margin-right:1.5mm;vertical-align:-0.5mm;background:var(--c)}
+.foot{position:absolute;left:13mm;right:13mm;bottom:6mm;border-top:1px solid var(--line);padding-top:1.5mm;font-size:12pt;color:var(--muted);display:flex;justify-content:space-between}
+</style>
+</head>
+<body>
+<section class="page">
+  <h1>ใบสมัครนี้ใช้ข้อมูลจากอะไรบ้าง</h1>
+  <p class="sub">ทุ่นเฝ้าระวังระดับแพ · OEC Hackathon Season 3 · ตั้งแต่เห็นปัญหาจนได้ไฟล์ที่ส่ง</p>
+
+  <div class="flow">
+    <div class="step">
+      <div class="no">1</div><h2>ปัญหาจริง</h2>
+      <div class="q">หอยตายแค่ไหน เพราะอะไร</div>
+      <div class="src"><b>สผ. 24 ก.ย. 2566</b>แปลงหอยแมลงภู่กว่า 80% จากเกือบ 300 แปลงโดนแพลงก์ตอนบลูม</div>
+      <div class="src"><b>กรมประมง 19 ต.ค. 2565</b>คลองตำหรุ: DO 3.22, เค็ม 14 กับ 26 ppt, ตะกอน 174 mg/L</div>
+      <div class="src"><b>Kaewkhong และคณะ 2569</b>ศรีราชา: น้ำแยกชั้น ออกซิเจนต่ำสุดอาจอยู่ชั้นกลาง</div>
+    </div>
+    <div class="arrow">›</div>
+    <div class="step">
+      <div class="no">2</div><h2>รู้จักหอย</h2>
+      <div class="q">หอยแมลงภู่เขียวทนอะไรได้แค่ไหน</div>
+      <div class="src"><b>McFarland และคณะ 2556</b>ความเค็ม 10–15 ppt กรองน้ำลดลงชัด ต่ำกว่า 10 รอดน้อย</div>
+      <div class="src"><b>ม.บูรพา สถานีบางแสน–วอนนภา</b>มีการเตือนระดับอ่าวแล้ว แต่ไม่ได้บอกรายแพ</div>
+      <div class="src team"><b>ทีมคุยกัน 20 ธ.ค.</b>ทำหอยแมลงภู่กับหอยนางรมแบบแขวน ไม่ทำหอยแครง</div>
+    </div>
+    <div class="arrow">›</div>
+    <div class="step">
+      <div class="no">3</div><h2>ออกแบบทุ่น</h2>
+      <div class="q">วัดอะไร ที่ความลึกไหน เตือนเมื่อไร</div>
+      <div class="src"><b>กรมประมง 2565 (ความลึก 3.50 ม.)</b>เหตุผลที่ต้องมีเซนเซอร์ความลึก กันหัววัดแตะโคลน</div>
+      <div class="src"><b>ข้อมูลข้อ 1–2</b>วัด DO และความเค็มทั้ง 1 ม. และ 3 ม.</div>
+      <div class="src team"><b>เกณฑ์ตั้งต้นของทีม</b>DO ต่ำกว่า 3 mg/L สองรอบ จะปรับกับผู้เลี้ยงและประมงอำเภอ</div>
+    </div>
+    <div class="arrow">›</div>
+    <div class="step">
+      <div class="no">4</div><h2>ราคาและงบ</h2>
+      <div class="q">ทุ่น 1 ลูก และค่าดูแลรายเดือน</div>
+      <div class="src"><b>element14 ไทย / DFRobot</b>หัววัดความเค็ม K=10 ราว 2,900 บาท, เซนเซอร์ความลึก $43.90 (ราว 1,600 บาท)</div>
+      <div class="src"><b>LINE for Business</b>ค่าแพ็กเกจ LINE OA</div>
+      <div class="src team"><b>ประมาณการของทีม</b>ทุ่นต้นแบบราว 28,500 บาท, ค่าดูแลราว 200 บาท/ฟาร์ม/เดือน</div>
+    </div>
+    <div class="arrow">›</div>
+    <div class="step">
+      <div class="no">5</div><h2>ทดสอบกับชุมชน</h2>
+      <div class="q">รู้ได้อย่างไรว่าใช้ได้จริง</div>
+      <div class="src team"><b>สัมภาษณ์ผู้เลี้ยง 10 ราย</b>ม.ค.–ก.พ. 2570 (ยังไม่ได้ลงพื้นที่)</div>
+      <div class="src team"><b>เครื่องมาตรฐาน ม.บูรพา</b>วัดเทียบทุก 0.5 ม. เช็ดหัววัดทุกสัปดาห์</div>
+      <div class="src team"><b>แล็บตรวจโลหะหนัก</b>เก็บเนื้อหอยส่งตรวจเมื่อความเค็มลดฮวบ (รอราคา)</div>
+    </div>
+  </div>
+
+  <div class="out">
+    <div class="box"><h3>ใช้ชี้ทางเท่านั้น</h3>รายงาน AI 2 ฉบับ (ล้วงลึกลงหอย, วิศวกรรมฟาร์มหอย) ใส่ลงใบสมัครเฉพาะตัวเลขที่เปิดต้นฉบับยืนยันแล้ว ตัวเลขที่ AI คำนวณเองไม่ใช้</div>
+    <div class="box"><h3>ได้ออกมาเป็น</h3>ไฟล์แนบ 5 หน้า (สไลด์) + คำตอบ 3 ช่องในฟอร์ม อยู่ในโฟลเดอร์ "ไฟล์ส่ง"</div>
+  </div>
+  <div class="legend">
+    <span style="--c:var(--teal)">ข้อมูลจากหน่วยงานหรืองานวิจัย</span>
+    <span style="--c:var(--orange)">การตัดสินใจหรือประมาณการของทีม</span>
+  </div>
+  <div class="foot"><span>ทุ่นเฝ้าระวังระดับแพ · ผังแหล่งข้อมูล</span><span>20 ธ.ค. 2569</span></div>
+</section>
+</body>
+</html>

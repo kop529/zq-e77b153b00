@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ทุ่นเฝ้าระวังระดับแพ | OEC Hackathon Season 3</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<nav class="tools" aria-label="แถบนำเสนอ">
+ <div class="controls"><button type="button" id="prev" aria-label="หน้าก่อนหน้า">‹</button><output id="counter" aria-live="polite">1 / 5</output><button type="button" id="next" aria-label="หน้าถัดไป">›</button></div>
+ <div class="brand">ทุ่นเฝ้าระวังระดับแพ</div>
+ <div class="controls"><button type="button" id="open">ข้อมูลทีม</button><button type="button" id="save">บันทึก HTML</button><button type="button" id="print">พิมพ์ / PDF</button><button type="button" id="show">นำเสนอ</button></div>
+</nav>
+<dialog id="editor">
+  <form id="details">
+   <h2>ข้อมูลทีม</h2><p>เติมเฉพาะข้อมูลที่ยืนยันแล้ว ช่องที่เว้นไว้จะไม่แสดงในสไลด์</p>
+   <label>ชื่อทีม<input name="team" maxlength="36" autocomplete="off"></label>
+   <label>สถานศึกษาและอำเภอ<input name="school" maxlength="60" autocomplete="off"></label>
+   <label>ความเกี่ยวข้องกับชุมชน หรือสิ่งที่ได้ยินจากผู้เลี้ยงจริง<textarea name="local" rows="2" maxlength="105"></textarea></label>
+   <label>แหล่งเงินสำหรับทุ่นต้นแบบที่ยืนยันแล้ว<input name="fund" maxlength="44" autocomplete="off"></label>
+   <p>เมื่อแก้เสร็จ กด “บันทึก HTML” เพื่อเก็บสำเนา หรือพิมพ์เป็น PDF แนวนอนขนาด A4</p>
+   <div class="controls"><button type="button" id="cancel">ยกเลิก</button><button type="submit">ใช้ข้อมูลนี้</button></div>
+  </form>
+</dialog>
+<main id="deck">
+<section class="slide cover" aria-label="1 ทุ่นเฝ้าระวังระดับแพ">
+  <figure class="coverArt">
+    <img src="{{cover}}" alt="ภาพจำลองทุ่นวัดน้ำสีส้มพร้อมแผงโซลาร์เซลล์ที่ผูกกับมุมแพไม้ไผ่">
+    <figcaption>ภาพจำลองแนวคิด</figcaption>
+  </figure>
+  <div class="coverText">
+    <div class="series">OEC HACKATHON SEASON 3</div>
+    <p class="edition">Local Ignite จุดประกายความคิด ปลุกชีวิตชุมชน</p>
+    <div class="coverMain">
+      <h1>ทุ่นเฝ้าระวัง<br><span>ระดับแพ</span></h1>
+      <p class="lede">วัดออกซิเจนใต้แพสองระดับ<br>แล้วส่ง LINE บอกผู้เลี้ยงหอย<br>ว่าน้ำชั้นไหนเริ่มมีปัญหา</p>
+    </div>
+    <div class="home">
+       <p class="byline" id="teamline" hidden></p>
+       <p class="school" id="schoolline" hidden></p>
+       <p class="place">อ่างศิลาและคลองตำหรุ จ.ชลบุรี</p>
+       <p class="theme">เศรษฐกิจที่ยั่งยืน &nbsp; / &nbsp; SDG 14 ทรัพยากรทางทะเล</p>
+    </div>
+  </div>
+</section>
+
+<section class="slide issue" aria-label="2 ปัญหาของชุมชน">
+ <figure class="rope"><img src="{{mussels}}" alt="หอยแมลงภู่ที่เกาะเชือกเลี้ยงเป็นพวง"></figure>
+ <div class="issueContent">
+  <h2>ใต้แพอาจขาดออกซิเจน<br>แม้ผิวน้ำดูปกติ</h2>
+  <div class="scaleImpact">
+    <div class="impactNumber"><small>กว่า</small> 80<span>%</span></div>
+    <p>ของแปลงหอยแมลงภู่เกือบ 300 แปลงในชลบุรี<br>ได้รับผลกระทบจากแพลงก์ตอนบลูมในเดือนกันยายน 2566</p>
+  </div>
+  <div class="explain">
+    <h3>ทำไมต้องวัดตรงที่หอยแขวนอยู่</h3>
+    <p>น้ำจืดที่ไหลลงทะเลอาจทำให้น้ำแยกชั้น งานวิจัยที่ศรีราชา<br>พบว่าออกซิเจนเปลี่ยนไปตามความลึก บางครั้งชั้นกลาง<br>มีออกซิเจนต่ำที่สุด ผู้เลี้ยงจึงประเมินจากผิวน้ำได้ยาก</p>
+  </div>
+  <div class="explain">
+    <h3>ข้อมูลที่ยังขาดสำหรับแต่ละแพ</h3>
+    <p>สถานีบางแสนของ ม.บูรพา แจ้งเตือนผ่าน LINE อยู่แล้ว<br>เราอยากให้ผู้เลี้ยงหอยแมลงภู่และหอยนางรมรู้เพิ่มว่า<br>ที่แพของตน น้ำชั้นไหนยังมีออกซิเจนพอสำหรับหอย</p>
+  </div>
+  <p id="localnote" class="localnote" hidden></p>
+ </div>
+ <footer><p>แหล่งข้อมูล &nbsp; <a href="https://www.onep.go.th/?p=84693">สผ. ข่าวแพลงก์ตอนบลูม 24 ก.ย. 2566</a> &nbsp; / &nbsp; <a href="https://doi.org/10.3389/fmars.2025.1708069">Kaewkhong และคณะ (2569)</a> &nbsp; / &nbsp; <a href="https://eqmplatform.onep.go.th/public-success/detail/1442">ม.บูรพา สถานีบางแสน–วอนนภา</a></p><span>02 / 05</span></footer>
+</section>
+
+<section class="slide system" aria-label="3 การทำงานและตัวอย่างข้อความเตือน">
+  <h2>ทุ่นวัดน้ำทุก 15 นาที แล้วเตือนตามวิธีเลี้ยงหอย</h2>
+  <p class="intro">ทุ่นใช้ไฟจากแผงโซลาร์เซลล์ ส่งค่าผ่าน 4G และแจ้งเตือนทาง LINE เมื่อความเสี่ยงเปลี่ยนระดับ</p>
+  <div class="work">
+   <figure class="sea">
+     <img src="{{section}}" alt="ภาพตัดขวางใต้แพ เชือกหอยอยู่ใกล้หัววัดที่ระดับ 1 และ 3 เมตร">
+     <div class="sample topReading">
+       <div class="depth">ความลึก 1 เมตร</div>
+       <div class="reading">5.1 <span>mg/L</span></div>
+       <p>วัดความเค็มและอุณหภูมิด้วย</p>
+     </div>
+     <div class="sample lowReading">
+       <div class="depth">ความลึก 3 เมตร</div>
+       <div class="reading">2.4 <span>mg/L</span></div>
+       <p>วัดออกซิเจนอย่างเดียว</p>
+     </div>
+     <figcaption><b>ออกซิเจนละลายน้ำ</b>ข้อมูลจำลองเวลา 14.30 น.</figcaption>
+   </figure>
+   <div class="alert">
+      <div class="message">
+        <div class="msgHead"><strong>ตัวอย่างข้อความ LINE</strong><span>คลองตำหรุ &nbsp; 14.30 น.</span></div>
+        <h3>ออกซิเจนต่ำที่ระดับ 3 เมตร</h3>
+        <p>วัดได้ 2.4 mg/L ต่ำกว่า 3 mg/L สองรอบติดกัน<br>ที่ 1 เมตรยังวัดได้ 5.1 mg/L ความเค็ม 27 ppt</p>
+        <p><b>แพเชือก</b> &nbsp;ตรวจหอยและสภาพน้ำก่อนพิจารณา<br>ยกเชือกมาที่ระดับ 1–1.5 เมตร</p>
+        <p><b>แบบปักหลัก</b> &nbsp;หากย้ายหอยไม่ได้ ให้ตรวจหอย<br>ที่ได้ขนาดและปรึกษาประมงอำเภอก่อนเก็บ</p>
+        <p class="fine">ใช้ข้อมูลประกอบการตัดสินใจและตรวจแพก่อนลงมือ</p>
+      </div>
+      <h3 class="exception">ถ้าชั้นบนจืดลง</h3>
+      <p class="caution">ทุ่นยังไม่วัดความเค็มที่ 3 เมตร จึงต้องตรวจน้ำ<br>ชั้นล่างเพิ่มก่อนพิจารณาหย่อนเชือก</p>
+      <p class="safe"><b>กลางคืน</b> ให้รอจนสว่างและตรวจสภาพอากาศ<br>หากมีประกาศคลื่นลมแรง ให้งดออกเรือ</p>
+   </div>
+  </div>
+  <footer><p>เกณฑ์เตือนเป็นข้อเสนอเบื้องต้น ทีมจะทดสอบและปรับร่วมกับผู้เลี้ยงและประมงอำเภอ</p><span>03 / 05</span></footer>
+</section>
+
+<section class="slide pilot" aria-label="4 การทดสอบและต้นทุนทุ่นต้นแบบ">
+ <h2>ก่อนขยายไป 20 ฟาร์ม ทุ่นต้องผ่านอะไรบ้าง</h2>
+ <p class="intro">ทีมวางแผนสัมภาษณ์ผู้เลี้ยง 10 รายในอ่างศิลาและคลองตำหรุ เพื่อดูว่าแต่ละแพปรับระดับเชือกได้จริงแค่ไหน</p>
+ <div class="route">
+   <div class="plan">
+    <article>
+      <div class="when">ม.ค.–ก.พ. 2570</div>
+      <h3>คุยกับผู้เลี้ยงก่อนสร้างทุ่น</h3>
+      <p>ถามความลึกช่วงน้ำลง เวลาที่ใช้ยกเชือกและค่าใช้จ่ายที่รับไหว<br>ทีมจะสร้างต้นแบบเมื่อมีอย่างน้อย 5 ใน 10 รายสนใจทดลอง</p>
+    </article>
+    <article>
+      <div class="when">มี.ค.–พ.ค. 2570</div>
+      <h3>ทดสอบในถังแล้วติดทุ่น 1–2 ลูกที่แพจริง</h3>
+      <table class="tests" aria-label="เกณฑ์ทดสอบทุ่นต้นแบบ">
+        <tr><td>ค่าออกซิเจนต่างจากเครื่องมาตรฐาน<br>ไม่เกิน 0.5 mg/L</td><td>อย่างน้อย 9 ใน 10 ครั้ง</td></tr>
+        <tr><td>ทุ่นส่งข้อมูลสำเร็จ</td><td>อย่างน้อย 95% ของรอบ</td></tr>
+        <tr><td>ผู้เลี้ยงอ่านแล้วบอกวิธีรับมือได้ถูกต้อง</td><td>อย่างน้อย 8 ใน 10 คน</td></tr>
+      </table>
+    </article>
+    <article>
+      <div class="when">ส.ค.–ต.ค. 2570</div>
+      <h3>ทดลองใช้ทุ่น 3 ลูกร่วมกันใน 20 ฟาร์ม</h3>
+      <p>ช่วงน้ำจืดไหลลงทะเล ทีมจะวัดน้ำที่แพข้างเคียงเพื่อหาระยะ<br>ที่ใช้ทุ่นร่วมกันได้ ตั้งเป้าให้เตือนผิดไม่เกิน 1 ใน 3 ครั้ง<br>และมีผู้เลี้ยงอย่างน้อยครึ่งหนึ่งยินดีร่วมจ่ายค่าดูแล</p>
+    </article>
+   </div>
+   <div class="prototype">
+     <figure><img src="{{kit}}" alt="ภาพจำลองทุ่น แผงโซลาร์เซลล์ สายและหัววัด"></figure>
+     <h3>ประมาณการงบทุ่นต้นแบบ 1 ลูก</h3>
+     <div class="cost">24,000 <span>บาท</span></div>
+     <table class="parts" aria-label="ประมาณการต้นทุนเป็นบาท">
+       <tr><td>หัววัดออกซิเจน 2 จุด</td><td>11,800</td></tr>
+       <tr><td>หัววัดความเค็มและวงจรวัดอุณหภูมิ</td><td>3,900</td></tr>
+       <tr><td>บอร์ด 4G แหล่งจ่ายไฟและโครงทุ่น</td><td>6,800</td></tr>
+       <tr><td>ซิมและน้ำยาสอบเทียบ</td><td>1,500</td></tr>
+     </table>
+     <p id="fundline">ทีมวางแผนขอทุนจากเทศบาลหรือกองทุนหมู่บ้าน</p>
+   </div>
+ </div>
+ <footer><p>ทีมจะขอยืมเครื่องวัดมาตรฐานจาก ม.บูรพา เพื่อวัดเทียบทุก 0.5 เมตร และตรวจว่าหัววัดสองจุดพลาดชั้นที่ออกซิเจนต่ำหรือไม่</p><span>04 / 05</span></footer>
+</section>
+
+<section class="slide shared" aria-label="5 การดูแลและผลลัพธ์ที่ชุมชนจะติดตาม">
+ <figure class="bay"><img src="{{community}}" alt="ภาพประกอบผู้เลี้ยงหอยบนเรือกำลังตรวจเชือกที่แพไม้ไผ่"></figure>
+ <div class="closing">
+  <h2>ปีที่สอง ชุมชนจะดูแลทุ่นร่วมกันอย่างไร</h2>
+  <div class="economy">
+    <div class="budget">
+      <p class="scenario">หาก 50 ฟาร์มร่วมกันดูแลทุ่น 5 ลูก</p>
+      <div class="price"><small>ราว</small> 200 <span>บาทต่อฟาร์มต่อเดือน</span></div>
+      <table aria-label="ค่าใช้จ่ายของเครือข่ายทุ่นในหนึ่งปี">
+        <tr><td>ค่าเสื่อมและค่าดูแล 5 ลูก ลูกละ 21,000 บาท</td><td>105,000</td></tr>
+        <tr><td>ค่า LINE OA แพ็กเกจเบสิก รวมภาษีโดยประมาณ</td><td>16,400</td></tr>
+        <tr class="total"><td>รวมโดยประมาณ (บาทต่อปี)</td><td>121,400</td></tr>
+      </table>
+      <p class="ifhalf">ถ้าร่วมจ่ายเพียง 25 ฟาร์ม ค่าใช้จ่ายจะเพิ่มเป็น<br>ราว <b>405 บาทต่อฟาร์มต่อเดือน</b> ทีมจะถามความสมัครใจ<br>ก่อนขยายจำนวนทุ่น</p>
+    </div>
+    <div class="stewards">
+      <h3>ใครเป็นเจ้าของและดูแลต่อ</h3>
+      <p>ให้กลุ่มผู้เลี้ยงถือครองทุ่น ข้อมูลและบัญชี LINE<br>ทีมจะฝึกคนในชุมชนกับรุ่นน้องให้ดูแลอุปกรณ์<br>และเช็ดหัววัดทุก 1–2 สัปดาห์</p>
+      <h3>รู้ได้อย่างไรว่าเตือนทัน</h3>
+      <p>หลังเตือนแต่ละครั้ง ทีมจะถามว่าผู้เลี้ยงทำอะไร<br>ขายหอยได้ทันเป็นเงินเท่าไร แล้วเปรียบเทียบ<br>กับค่าดูแลที่จ่าย พร้อมบันทึกว่าเจ้าหน้าที่<br>มาเก็บตัวอย่างน้ำได้ภายใน 24 ชั่วโมงหรือไม่</p>
+    </div>
+  </div>
+ </div>
+ <footer><p>ประมาณการของทีมสำหรับทุ่นรุ่นใช้งานจริง &nbsp; / &nbsp; <a href="https://lineforbusiness.com/th/service/line-oa-features">LINE for Business อัตราค่าบริการ LINE Official Account</a> &nbsp; / &nbsp; ภาพประกอบจำลองด้วย AI</p><span>05 / 05</span></footer>
+</section>
+</main>
+<script id="record" type="application/json">{"team":"","school":"","local":"","fund":""}</script>
+<script>/*VIEWER*/</script>
+<style>/*FONTS*/</style>
+</body>
+</html>

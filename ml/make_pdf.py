@@ -1,5 +1,5 @@
 import re,base64,sys
-src=open('tmp/draft_ml/OEC-Form-Answers-20Dec.html',encoding='utf-8').read(); ff=''.join(re.findall(r'@font-face\{[^}]*\}',src))
+src=open('สร้างไฟล์/ร่าง/OEC-Form-Answers-20Dec.html',encoding='utf-8').read(); ff=''.join(re.findall(r'@font-face\{[^}]*\}',src))
 img=base64.b64encode(open('ml/fig_test2568.png','rb').read()).decode()
 A=lambda u,t:f'<a href="{u}">{t}</a>'
 def tb(h,rows,w): return '<table><tr>'+''.join(f'<th style="width:{x}%">{c}</th>' for c,x in zip(h,w))+'</tr>'+''.join('<tr>'+''.join(f'<td>{c}</td>' for c in r)+'</tr>' for r in rows)+'</table>'
@@ -52,4 +52,4 @@ body=f'''<header><h1>เราใช้ ML ทำอะไร และใช้
 css='''@page{size:A4;margin:17mm 18mm}*{box-sizing:border-box}body{margin:0;font:400 19pt/1.24 "TH Sarabun New";color:#12282c}h1{font-size:32pt;line-height:1.1;margin:0;padding-top:4pt}.sub,.cap{color:#55676a;font-size:16pt;margin:4pt 0 0}header{border-bottom:1pt solid #12282c;padding-bottom:9pt}
 h2{font-size:24pt;line-height:1.15;margin:16pt 0 3pt;break-after:avoid}h3{font-size:20pt;margin:12pt 0 2pt}p{margin:5pt 0}.big{font-size:22pt;line-height:1.22}ul{margin:4pt 0;padding-left:20pt}li{margin-top:2pt}.pb{break-before:page}.pb h2:first-child{margin-top:0;padding-top:4pt}
 table{width:100%;border-collapse:collapse;margin:6pt 0;font-size:18pt;line-height:1.15;break-inside:avoid}th,td{text-align:left;vertical-align:top;padding:4pt 10pt 4pt 0;border-bottom:.6pt solid #c4cfcf}th{color:#55676a;font-size:16pt}img{width:100%;margin-top:4pt}a{color:#0b5a55}.q{font-weight:700;margin-top:12pt}'''
-open('output/pdf/สรุป_ML.html','w',encoding='utf-8').write(f'<!doctype html><html lang="th"><meta charset="utf-8"><title>สรุป ML</title><style>{ff}{css}</style><body>{body}</body></html>')
+open('เอกสาร/สรุป_ML.html','w',encoding='utf-8').write(f'<!doctype html><html lang="th"><meta charset="utf-8"><title>สรุป ML</title><style>{ff}{css}</style><body>{body}</body></html>')

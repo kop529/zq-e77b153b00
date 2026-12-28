@@ -1,6 +1,6 @@
-# ฉบับหลังศาลและ 3 ตัวเถียง: แก้จาก tmp/backup_26Dec -> โฟลเดอร์ OUT (python -X utf8 -I tmp/build_court.py OUT/)
+# สร้างใบสมัครและสไลด์: อ่าน สร้างไฟล์/ต้นฉบับ แล้วแทนข้อความตามรายการข้างล่าง (รันผ่าน make.sh)
 import re,html,sys
-B='tmp/backup_26Dec/'; O=sys.argv[1]
+B='สร้างไฟล์/ต้นฉบับ/'; O=sys.argv[1]
 rd=lambda f:open(f,encoding='utf-8',newline='').read()
 def wr(f,s): open(f,'w',encoding='utf-8',newline='').write(s)
 def sub(s,a,b,n=1):

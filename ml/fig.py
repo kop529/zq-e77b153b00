@@ -1,6 +1,6 @@
 import pandas as pd,numpy as np,matplotlib,re,base64; matplotlib.use('Agg')
 import matplotlib.pyplot as plt; from matplotlib import font_manager as fm; import matplotlib.dates as md
-s=open('tmp/draft_ml/OEC-Raft-Buoy-Sarabun-20Dec.html',encoding='utf-8').read()
+s=open('สร้างไฟล์/ร่าง/OEC-Raft-Buoy-Sarabun-20Dec.html',encoding='utf-8').read()
 m=re.search(r'font-weight:400;font-display:block;src:url\("?data:[^,]+,([^")]+)',s); open('ml/clean/sarabun.ttf','wb').write(base64.b64decode(m[1])); fm.fontManager.addfont('ml/clean/sarabun.ttf'); plt.rcParams.update({'font.family':fm.FontProperties(fname='ml/clean/sarabun.ttf').get_name(),'font.size':17,'axes.spines.top':False,'axes.spines.right':False})
 d=pd.read_csv('ml/clean/test2568_pred.csv',index_col=0,parse_dates=True); d.index=d.index+pd.Timedelta(hours=6)
 a=d['2025-04-14':'2025-04-19 23:00'].asfreq('1h'); print(len(a),a.isna().sum().to_dict())

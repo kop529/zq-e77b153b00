@@ -1,4 +1,4 @@
-M="$(cygpath -m $TEMP/m1)"; mkdir -p "$M"; cp output/pdf/สรุป_ML.html "$M/court.html"; rm -f "$M/court.pdf"
+M="$(cygpath -m $TEMP/m1)"; mkdir -p "$M"; cp เอกสาร/สรุป_ML.html "$M/court.html"; rm -f "$M/court.pdf"
 "/c/Program Files (x86)/Microsoft/Edge/Application/msedge.exe" --headless --disable-gpu --user-data-dir="$M/p_court" --no-pdf-header-footer --virtual-time-budget=5000 --print-to-pdf="$M/court.pdf" "file:///$M/court.html" 2>/dev/null
 for i in $(seq 30); do [ -s "$M/court.pdf" ] && break; sleep 1; done; sleep 1
 python -X utf8 -c "

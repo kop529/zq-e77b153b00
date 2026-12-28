@@ -8,3 +8,4 @@
 ข้อจำกัด: เทรนจากแม่น้ำ ไม่ใช่แพหอย ต้องเทรนซ้ำด้วยข้อมูลทุ่น
 
 compare_algo.py  เทียบ Ridge / Random Forest / XGBoost / CatBoost (ต้อง pip install xgboost catboost)
+feature_why.py  หลักฐานว่าทำไมเลือก feature นี้ | salinity_river.py  ลองทายความเค็มแม่น้ำ (ยังไม่อยู่ในใบสมัคร)
